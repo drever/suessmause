@@ -14,6 +14,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 |---|---|
 | `Kathedrale/Moldbug.lean` | Signatur + Axiome K1–K5, Monotonie-Lemma, Konsistenzmodell |
 | `Kathedrale/Poschardt.lean` | Signatur + Axiome P1–P3, Gegenmodell "kein Ratchet" |
+| `Kathedrale/Schelsky.lean` | Teil I als abstrakte Hierokratie (H1–H2), Grundthesen G1–G4 mit Seitenzahlen, Selbstanwendungssatz |
 | `Kathedrale/Morphismus.lean` | Brückenannahmen B1–B3, Interpretation Moldbug ⇒ Poschardt, erster Transfersatz |
 
 ## Methode
@@ -40,7 +41,20 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 - [ ] Quellen für alle K* und P* nachtragen
 - [ ] Behauptet Poschardt einen Ratchet? Dann P4.
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
-- [ ] Dritter Knoten: Schelsky, "Die Arbeit tun die anderen" (1975). Gibt es Morphismen Schelsky → Moldbug und Schelsky → Poschardt?
+- [ ] Morphismen Schelsky → Moldbug und Schelsky → Poschardt (Schelsky als gemeinsame Quelle, Span statt direkter Kante)
+- [ ] Klerus als zweites Modell von `Hierokratie` (Schelskys eigene Isomorphie-Behauptung, S. 13)
+
+## Korrespondenz-Hypothesen (noch unbewiesen)
+
+| Schelsky | Moldbug | Poschardt |
+|---|---|---|
+| Reflexionselite / Sinnvermittler | Kathedrale | Shitbürgertum |
+| Monopol auf Information, Bildung, Öffentlichkeit (S. 14) | Universitäten + Presse | – |
+| Sozialreligion statt Ideologie (S. 15) | Progressivismus als säkularisiertes Christentum | – |
+| Maskierung (S. 14) | Kathedrale als faktischer Souverän | – |
+| Produzenten ("die anderen") | – | Leistungsträger? (prüfen) |
+| Tarnung G1: Gegenideologie stärkt die Elite (S. 12f.) | Outer Party | Bückbürger? |
+| Umschlag ohne realen Gegner (S. 16) | – | – |
 - [ ] Build-Skript wie im Zorn-Projekt (kein `sorry`, `#print axioms`)
 
 ## Bauen
