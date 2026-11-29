@@ -76,7 +76,11 @@ textgedeckten zu gesetzten Begriffen.
 ## Offene Fragen / TODO
 
 - [ ] Quellen für alle K* und P* nachtragen
-- [ ] Behauptet Poschardt einen Ratchet? Dann P4.
+- [x] Behauptet Poschardt einen Ratchet? Nein, eher das Gegenteil: Umkehr (P7, `Poschardt.Umkehr`), siehe `keine_umkehr`
+- [ ] Ratchet vergleichen: Moldbug unbedingt, Schelsky bedingt (Frieden + Wohlstand, S. 159), Poschardt umkehrbar
+- [ ] Kandidaten aus [ES]: Staatseroberung und Staatsfinanzierung (S. 7, 12), Ausschluss grundsätzlicher Kritik (S. 7, 13), Klerus-Analogie "wie früher Lehrer oder Pfarrer" (S. 8), protestantische Prägung (S. 9)
+- [ ] Tocqueville / "Soft Totalitarianism" (ES, S. 13) als Span-Kandidat
+- [ ] Belege aus [ES] durch das Original ersetzen
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
 - [x] Kriterium 1 für `alsMoldbug`

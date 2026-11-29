@@ -91,4 +91,15 @@ theorem schelsky_bueckbuerger (S : Politik) (a : S.Akteur) (l : S.Lehre)
   -- wäre nicht typkorrekt. Da `dreieck` per `rfl` gilt, reicht Definitionsgleichheit.
   konservativ_ohne_ueberzeugung_bueckt (alsMoldbug S) (bruecke S) a l hp hz hu
 
+/-- **Wo der Kospan bricht.** Nimmt man Poschardts erwartete Umkehr (P7)
+    als Axiom, gibt es keine Übersetzung mehr aus Schelsky: In jedem
+    Schelsky-Modell ist die Heilslehre wegen S3 monoton.
+
+    Einschränkung: S3 ist zu stark kodiert. Schelsky erwartet, dass nur Kriege,
+    Bürgerkriege und Depressionen die Heilsherrschaft aufhalten (S. 159).
+    Ein *bedingter* Ratchet würde P7 im Krisenfall zulassen. Poschardts Grund für
+    die Umkehr ist aber ein anderer (Wählerwut, Stimmungswechsel). -/
+theorem keine_umkehr (S : Politik) : ¬ Poschardt.Umkehr (alsPoschardt S) :=
+  fun ⟨t, i, h1, h2⟩ => h2 (S.langfristig t i h1)
+
 end Kathedrale
