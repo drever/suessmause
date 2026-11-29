@@ -1,4 +1,4 @@
-# suessmause
+# suessmause 😻😻😻
 
 Experiment: Parallelen zwischen philosophisch-politischen Theorien als
 **Theoriemorphismen** formalisieren statt sie nur zu interpretieren.
