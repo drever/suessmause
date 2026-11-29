@@ -11,6 +11,12 @@ Vorläufige Quelle: die Leseprobe "Shitbürgertum in einfacher Sprache"
 in dritter Person ("Der Autor meint …"), also eine eigene Schicht zwischen Text
 und Kodierung. Belege sind später durch das Original zu ersetzen.
 
+Original: Kindle-Ausgabe, zitiert als `[SB, Kapitel, K. n]` ("Page n of 148";
+Kindle-Seiten können von den Anzeigeeinstellungen abhängen).
+Abgleich Vorwort (K. 12–18) mit [ES, S. 11–14]: Die Paraphrase ist inhaltlich
+meist treu, *fügt aber Prognosen hinzu*. Im Original-Vorwort steht nicht, ihre
+Zeit sei vorbei. [ES] ist deshalb für P7 kein Beleg.
+
 Anders als bei Moldbug gibt es hier `ueberzeugt` (innere Überzeugung,
 getrennt vom öffentlichen Vertreten) und ein psychologisches Motiv.
 -/
@@ -38,14 +44,21 @@ structure Signatur where
 /-- Axiome, die Poschardt (nach unserer Lesart) vertritt. -/
 structure Theorie extends Signatur where
   /-- P1: Der Zeitgeist ist, was das Shitbürgertum vertritt.
-      [ES, S. 12]: Das Shitbürgertum hat den Staat erobert und kontrolliert
-      Kultur, Medien, Bildung, Kirchen und staatsnahe NGOs, vor allem dort,
-      wo es um Sprache, Werte und Moral geht. -/
+      [SB, Vorwort, K. 15]: Es hat kulturelle Hegemonie aufgebaut (explizit
+      nach Gramsci), kontrolliert weite Teile des Kultur- und
+      Wissenschaftsbetriebs, nahezu alle Amtskirchen, rund vier Fünftel der
+      NGOs; dem ÖRR kommt eine besondere Rolle zu. K. 12: "Marsch durch die
+      Institutionen"; K. 17: freiwillige "Gleichschaltung" der vierten Gewalt.
+      Kodierungsproblem: Poschardt sagt "weite Teile", "nahezu alle",
+      "vier Fünftel", nicht "alle". Der Allquantor ist zu stark
+      (bei Moldbugs K4 ebenso). -/
   hegemonie : ∀ t i, zeitgeist t i ↔ ∀ a, shitbuerger a → vertritt a t i
   /-- P2: Bückbürger sind Bürgerliche, die den Zeitgeist wider ihre
       Überzeugung vertreten. [ES, S. 10]: Die Mitte habe sich zu lange
       gebückt und nicht gewehrt. Das "wider Überzeugung" stammt aus dem
-      Klappentext von "Bückbürgertum", nicht aus [ES]. -/
+      Klappentext von "Bückbürgertum", nicht aus [ES].
+      Beispiel [SB, Vorwort, K. 17]: Merkels "bemerkenswert frühe
+      Selbstaufgabe" nach dem liberalen Leipziger Parteitag 2003. -/
   bueck_def : ∀ a, bueckbuerger a ↔
     buergerlich a ∧ ∃ t i, zeitgeist t i ∧ vertritt a t i ∧ ¬ ueberzeugt a i
   /-- P3: Psychologische Ursache des Bückens. [ES, S. 9]: Der Autor nennt
@@ -53,9 +66,15 @@ structure Theorie extends Signatur where
       Das entspricht Schelskys "Herrschaftsfeigheit" (S. 161). -/
   motiv : ∀ a, bueckbuerger a → feige a
 
-/-- P7 (Kandidat, noch kein Axiom): Umkehr. Poschardt erwartet, dass die
-    Dominanz endet: "Vibe Change" [ES, S. 7], ihre Zeit sei vorbei [ES, S. 11],
-    ein politischer Wechsel stehe bevor [ES, S. 10]. -/
+/-- P7 (Kandidat, noch kein Axiom): Umkehr.
+    Dafür: "Vibe Change" [ES, S. 7] und politischer Wechsel [ES, S. 10],
+    beides aus dem Vorvorwort, am Original noch zu prüfen.
+    Dagegen: Im Original-Vorwort ist die Umkehr eine *Forderung*, keine
+    Prognose. Das Shitbürgertum müsse eingehegt und zerlegt werden; Selbstkritik
+    sei zu wünschen, davon könne er aber nicht ausgehen [SB, Vorwort, K. 17f.].
+    Bemerkenswert: Nach [SB, K. 15] deutet das Shitbürgertum selbst Fukuyamas
+    Ende der Geschichte als Auftrag für ein "ewig währendes" Regime. Den
+    Ratchet glaubt also das Milieu, nicht Poschardt. -/
 abbrev Umkehr (P : Theorie) : Prop :=
   ∃ t i, P.zeitgeist t i ∧ ¬ P.zeitgeist (t + 1) i
 

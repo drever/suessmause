@@ -78,8 +78,13 @@ textgedeckten zu gesetzten Begriffen.
 - [ ] Quellen für alle K* und P* nachtragen
 - [x] Behauptet Poschardt einen Ratchet? Nein, eher das Gegenteil: Umkehr (P7, `Poschardt.Umkehr`), siehe `keine_umkehr`
 - [ ] Ratchet vergleichen: Moldbug unbedingt, Schelsky bedingt (Frieden + Wohlstand, S. 159), Poschardt umkehrbar
-- [ ] Kandidaten aus [ES]: Staatseroberung und Staatsfinanzierung (S. 7, 12), Ausschluss grundsätzlicher Kritik (S. 7, 13), Klerus-Analogie "wie früher Lehrer oder Pfarrer" (S. 8), protestantische Prägung (S. 9)
-- [ ] Tocqueville / "Soft Totalitarianism" (ES, S. 13) als Span-Kandidat
+- [ ] Kandidaten aus [SB, Vorwort], als Axiome zu entscheiden:
+  - P4 Staat als Beute und Nährboden (K. 12, 14, 15), Ampel "an den Schalthebeln der Macht" (K. 17)
+  - P5 Ausschluss: das exklusive "Wir" definiert das Nicht-Wir, Denunziation, mediale Schauprozesse; wer kritische Fragen hatte, gehörte nicht dazu (K. 15f.)
+  - P6 Calvinistische Struktur: Erwählte und Sünder, "sündenfreie Eliten", Status über moralische Reinheit, Erwählte erkennen sich am Stil (K. 14); säkularprotestantische Verschiebung nach 1989 (K. 17). Fast wörtlich Moldbugs These, Progressivismus sei säkularisierter Calvinismus/Puritanismus
+  - P8 Maskierung: Das Shitbürgertum gibt sich als Bewahrer der Nachkriegsordnung und baut zugleich "kulturelle Umgehungsstraßen" (K. 17). Entspricht Schelskys G3
+- [ ] Quantoren: "weite Teile", "nahezu alle" statt "alle" (P1, K4, S1)
+- [ ] Gramsci (K. 15) und Tocqueville (K. 16) als Span-Kandidaten; Schelsky (1975) beschreibt Poschardts zweite Phase, die "verbeamteten Rebellionsdarsteller nach 1968" (K. 12), als Zeitgenosse
 - [ ] Belege aus [ES] durch das Original ersetzen
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
