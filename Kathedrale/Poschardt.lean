@@ -56,7 +56,7 @@ structure Theorie extends Signatur where
 /-- P7 (Kandidat, noch kein Axiom): Umkehr. Poschardt erwartet, dass die
     Dominanz endet: "Vibe Change" [ES, S. 7], ihre Zeit sei vorbei [ES, S. 11],
     ein politischer Wechsel stehe bevor [ES, S. 10]. -/
-def Umkehr (P : Theorie) : Prop :=
+abbrev Umkehr (P : Theorie) : Prop :=
   ∃ t i, P.zeitgeist t i ∧ ¬ P.zeitgeist (t + 1) i
 
 /-- Gegenmodell: Poschardts Axiome erzwingen *keinen* Ratchet.
