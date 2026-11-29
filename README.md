@@ -32,7 +32,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 ## Stand
 
 - Interpretation Moldbug ⇒ Poschardt geht durch, *aber nur mit* B1–B3:
-  Moldbug kennt weder innere Überzeugung noch Statusangst.
+  Moldbug kennt weder innere Überzeugung noch Feigheit.
 - Transfersatz `konservativ_ohne_ueberzeugung_bueckt`: In Moldbugs Welt
   ist das Bücken strukturell unvermeidlich.
 - Gegenrichtung: Poschardts Axiome erzwingen keinen Ratchet

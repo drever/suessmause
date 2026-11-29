@@ -16,7 +16,7 @@ sondern als Synthese (Kospan-Spitze).
 | konservativ   | politiker          | buergerlich            |
 | konsens       | heilslehre         | zeitgeist              |
 | ermaechtigt   | gewinntZustimmung  | –                      |
-| –             | herrschaftsfeige   | fuerchtetStatusverlust |
+| –             | herrschaftsfeige   | feige                  |
 | –             | ueberzeugt         | ueberzeugt             |
 
 **Vorsicht, degenerierte Übersetzung:** Schelsky hat keinen Begriff
@@ -60,7 +60,7 @@ def alsPoschardt (S : Politik) : Poschardt.Theorie where
   vertritt     := S.vertritt
   ueberzeugt   := S.ueberzeugt
   zeitgeist    := S.heilslehre
-  fuerchtetStatusverlust := S.herrschaftsfeige
+  feige        := S.herrschaftsfeige
   hegemonie    := S.hegemonie
   bueck_def    := fun _ => Iff.rfl
   motiv        := fun a h => S.feigheit a h.1 h.2
@@ -69,7 +69,7 @@ def alsPoschardt (S : Politik) : Poschardt.Theorie where
     B1 = Überzeugung, B2 = Herrschaftsfeigheit, B3 = S5. -/
 def bruecke (S : Politik) : Bruecke (alsMoldbug S) where
   ueberzeugt := S.ueberzeugt
-  furcht     := S.herrschaftsfeige
+  feige      := S.herrschaftsfeige
   motiv      := fun a h => by
     unfold bueckIn at h
     exact S.feigheit a h.1 h.2

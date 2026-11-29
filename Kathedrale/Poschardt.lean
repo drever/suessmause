@@ -31,8 +31,9 @@ structure Signatur where
   /-- Innere Überzeugung. -/
   ueberzeugt   : Akteur → Idee → Prop
   zeitgeist    : Nat → Idee → Prop
-  /-- Angst, uncool, altmodisch, nicht auf der Höhe der Zeit zu sein. -/
-  fuerchtetStatusverlust : Akteur → Prop
+  /-- Feigheit: dem Konflikt mit dem Milieu ausweichen [ES, S. 9].
+      Dazu gehört bei Poschardt die Angst, uncool oder altmodisch zu wirken. -/
+  feige        : Akteur → Prop
 
 /-- Axiome, die Poschardt (nach unserer Lesart) vertritt. -/
 structure Theorie extends Signatur where
@@ -49,9 +50,8 @@ structure Theorie extends Signatur where
     buergerlich a ∧ ∃ t i, zeitgeist t i ∧ vertritt a t i ∧ ¬ ueberzeugt a i
   /-- P3: Psychologische Ursache des Bückens. [ES, S. 9]: Der Autor nennt
       seine eigenen Annäherungsversuche an das Milieu im Rückblick feige.
-      Feigheit passt besser zu Schelskys "Herrschaftsfeigheit" (S. 161) als
-      der Name `fuerchtetStatusverlust`. -/
-  motiv : ∀ a, bueckbuerger a → fuerchtetStatusverlust a
+      Das entspricht Schelskys "Herrschaftsfeigheit" (S. 161). -/
+  motiv : ∀ a, bueckbuerger a → feige a
 
 /-- P7 (Kandidat, noch kein Axiom): Umkehr. Poschardt erwartet, dass die
     Dominanz endet: "Vibe Change" [ES, S. 7], ihre Zeit sei vorbei [ES, S. 11],
@@ -71,7 +71,7 @@ def ohneRatchet : Theorie where
   vertritt     := fun _ t _ => t = 0
   ueberzeugt   := fun _ _ => True
   zeitgeist    := fun t _ => t = 0
-  fuerchtetStatusverlust := fun _ => False
+  feige        := fun _ => False
   hegemonie    := fun _ _ => ⟨fun h _ _ => h, fun h => h () trivial⟩
   bueck_def    := fun _ => ⟨fun h => h.elim, fun h => h.1.elim⟩
   motiv        := fun _ h => h
