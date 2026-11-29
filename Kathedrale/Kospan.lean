@@ -29,16 +29,20 @@ namespace Kathedrale
 
 open Schelsky (Politik)
 
-/-- Moldbug → Schelsky. -/
+/-- Moldbug → Schelsky, zunächst nur auf Signaturebene. -/
+def sigAlsMoldbug (σ : Schelsky.PolitikSig) : Moldbug.Signatur where
+  Akteur      := σ.Akteur
+  Idee        := σ.Lehre
+  kathedrale  := σ.heilsverkuender
+  konservativ := σ.politiker
+  vertritt    := σ.vertritt
+  konsens     := σ.heilslehre
+  ermaechtigt := σ.gewinntZustimmung
+  koordiniert := False            -- degeneriert, siehe oben und `Degeneriert.lean`
+
+/-- Moldbug → Schelsky: die Axiome K1–K5 gelten in jedem Schelsky-Modell. -/
 def alsMoldbug (S : Politik) : Moldbug.Theorie where
-  Akteur      := S.Akteur
-  Idee        := S.Lehre
-  kathedrale  := S.heilsverkuender
-  konservativ := S.politiker
-  vertritt    := S.vertritt
-  konsens     := S.heilslehre
-  ermaechtigt := S.gewinntZustimmung
-  koordiniert := False            -- degeneriert, siehe oben
+  toSignatur  := sigAlsMoldbug S.toPolitikSig
   dezentral   := fun h => h
   selektion   := S.ausbeutung
   ratchet     := S.langfristig

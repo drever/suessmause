@@ -132,7 +132,9 @@ Demokratie, S. 162) und Poschardts psychologischen ("Herrschaftsfeigheit",
 S. 161). Eigene Signatur, damit Moldbug und Poschardt hineinübersetzt werden
 können (`Kathedrale/Kospan.lean`). -/
 
-structure Politik where
+/-- Signatur von II.7 (getrennt von den Axiomen, damit man Übersetzungen
+    auf Signaturebene untersuchen kann, siehe `Degeneriert.lean`). -/
+structure PolitikSig where
   Akteur          : Type
   /-- Argumente und Fragestellungen der sozialen Heilslehre. -/
   Lehre           : Type
@@ -146,6 +148,7 @@ structure Politik where
   herrschaftsfeige : Akteur → Prop
   /-- Mit `l` lässt sich in der Demokratie Zustimmung gewinnen (S. 162). -/
   gewinntZustimmung : Lehre → Prop
+structure Politik extends PolitikSig where
   /-- S1 (S. 162): Die Heilsverkünder bestimmen die öffentlichen Fragestellungen.
       Kodierung wie Moldbug K4: herrschend = von allen Heilsverkündern vertreten. -/
   hegemonie   : ∀ t l, heilslehre t l ↔ ∀ a, heilsverkuender a → vertritt a t l

@@ -16,6 +16,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 | `Kathedrale/Poschardt.lean` | Signatur + Axiome P1–P3, Gegenmodell "kein Ratchet" |
 | `Kathedrale/Schelsky.lean` | Teil I als abstrakte Hierokratie (H1–H2), Grundthesen G1–G4 mit Seitenzahlen, Selbstanwendungssatz |
 | `Kathedrale/Kospan.lean` | Moldbug → Schelsky ← Poschardt, kommutierendes Dreieck |
+| `Kathedrale/Degeneriert.lean` | Kriterium 1 (Kontingenz auf Signaturebene), `alsMoldbug` scheitert an `koordiniert` |
 | `Kathedrale/Morphismus.lean` | Brückenannahmen B1–B3, Interpretation Moldbug ⇒ Poschardt, erster Transfersatz |
 
 ## Methode
@@ -61,8 +62,13 @@ Moldbug → Schelsky geht durch, aber an dieser Stelle sagt er nichts.
    Brückenannahmen markiert und gezählt. Dann sieht man, welcher Anteil
    einer Parallele auf Brücken steht.
 
-Kriterium 1 lässt sich in Lean ausdrücken, etwa als Struktur, die die
-Interpretation zusammen mit Zeugen für Nichttrivialität bündelt.
+Kriterium 1 ist in `Kathedrale/Degeneriert.lean` umgesetzt. Gemessen wird auf
+*Signaturebene* (Strukturen ohne Axiome), weil K1 ja gerade verlangt, dass die
+Zieltheorie `koordiniert` widerlegt. Ergebnis: `alsMoldbug` scheitert genau an
+`koordiniert` (`alsMoldbug_degeneriert`), die übrigen fünf Begriffe sind
+kontingent. Grenze: Eine Mogel-Übersetzung („koordiniert“ := Negation von S1)
+besteht Kriterium 1 (`mogel_kontingent`, `mogel_k1`). Dagegen hilft erst
+Kriterium 2.
 Kriterium 3 ist am leichtesten umzusetzen. Offen ist, ob man ein Maß für die
 "Güte" eines Morphismus definieren kann, z. B. als Verhältnis von
 textgedeckten zu gesetzten Begriffen.
@@ -73,7 +79,8 @@ textgedeckten zu gesetzten Begriffen.
 - [ ] Behauptet Poschardt einen Ratchet? Dann P4.
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
-- [ ] Kriterium gegen degenerierte Übersetzungen (siehe Abschnitt oben)
+- [x] Kriterium 1 für `alsMoldbug`
+- [ ] Kriterium 1 für `alsPoschardt` und `interpretation`; Kriterium 2 formalisieren
 - [ ] Span-Kandidaten für gemeinsame Vorfahren, von Schelsky selbst genannt: Weber (Teil I), Sorel (S. 11), Veblen, Gehlen
 - [ ] Strukturelle Ähnlichkeit (Analogie) vs. Abstammung (Homologie) methodisch trennen
 - [ ] Klerus als zweites Modell von `Hierokratie` (Schelskys eigene Isomorphie-Behauptung, S. 13)
