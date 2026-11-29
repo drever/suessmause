@@ -37,13 +37,43 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 - Gegenrichtung: Poschardts Axiome erzwingen keinen Ratchet
   (`zeitgeist_nicht_monoton`).
 
+## Problem: degenerierte Übersetzungen
+
+Ein Theoriemorphismus lässt sich billig herstellen. Fehlt der Zieltheorie ein
+Begriff der Quelltheorie, kann man ihn in der Übersetzung trivial setzen
+(`False` oder `True`). Dann ist das zugehörige Axiom leer erfüllt, und der
+Morphismus "beweist" eine Parallele, die im Text gar nicht vorkommt.
+
+**Konkreter Fall** (`Kathedrale/Kospan.lean`, `alsMoldbug`): Moldbugs K1
+sagt, die Kathedrale entsteht dezentral (`¬ koordiniert`). Schelskys
+Signatur hat keinen Begriff von Koordination. Wir setzen
+`koordiniert := False`, damit gilt K1 trivial. Der Morphismus
+Moldbug → Schelsky geht durch, aber an dieser Stelle sagt er nichts.
+
+**Mögliche Kriterien:**
+
+1. *Nichttrivialität:* Jedes übersetzte Prädikat ist im Zielmodell weder
+   leer noch allumfassend. Zum Beispiel muss es Akteure geben, die es erfüllen,
+   und solche, die es nicht erfüllen.
+2. *Textdeckung:* Jeder Quellbegriff wird auf einen Begriff abgebildet, den
+   der Zieltext selbst hat (mit Seitenzahl), nicht auf eine Konstante.
+3. *Buchführung:* Triviale Setzungen sind erlaubt, werden aber explizit als
+   Brückenannahmen markiert und gezählt. Dann sieht man, welcher Anteil
+   einer Parallele auf Brücken steht.
+
+Kriterium 1 lässt sich in Lean ausdrücken, etwa als Struktur, die die
+Interpretation zusammen mit Zeugen für Nichttrivialität bündelt.
+Kriterium 3 ist am leichtesten umzusetzen. Offen ist, ob man ein Maß für die
+"Güte" eines Morphismus definieren kann, z. B. als Verhältnis von
+textgedeckten zu gesetzten Begriffen.
+
 ## Offene Fragen / TODO
 
 - [ ] Quellen für alle K* und P* nachtragen
 - [ ] Behauptet Poschardt einen Ratchet? Dann P4.
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
-- [ ] Kriterium gegen degenerierte Übersetzungen (z. B. `koordiniert := False`)
+- [ ] Kriterium gegen degenerierte Übersetzungen (siehe Abschnitt oben)
 - [ ] Span-Kandidaten für gemeinsame Vorfahren, von Schelsky selbst genannt: Weber (Teil I), Sorel (S. 11), Veblen, Gehlen
 - [ ] Strukturelle Ähnlichkeit (Analogie) vs. Abstammung (Homologie) methodisch trennen
 - [ ] Klerus als zweites Modell von `Hierokratie` (Schelskys eigene Isomorphie-Behauptung, S. 13)
