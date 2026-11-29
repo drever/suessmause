@@ -86,8 +86,9 @@ theorem dreieck (S : Politik) :
 theorem schelsky_bueckbuerger (S : Politik) (a : S.Akteur) (l : S.Lehre)
     (hp : S.politiker a) (hz : S.gewinntZustimmung l)
     (hu : ¬ S.ueberzeugt a l) :
-    (alsPoschardt S).bueckbuerger a := by
-  rw [← dreieck]
-  exact konservativ_ohne_ueberzeugung_bueckt (alsMoldbug S) (bruecke S) a l hp hz hu
+    (alsPoschardt S).bueckbuerger a :=
+  -- Kein `rw [← dreieck]`: `a : S.Akteur` hängt von der Struktur ab, das Motiv
+  -- wäre nicht typkorrekt. Da `dreieck` per `rfl` gilt, reicht Definitionsgleichheit.
+  konservativ_ohne_ueberzeugung_bueckt (alsMoldbug S) (bruecke S) a l hp hz hu
 
 end Kathedrale
