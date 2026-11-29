@@ -17,7 +17,7 @@ Die Übersetzung der Grundbegriffe:
 | zeitgeist      | konsens       |
 | vertritt       | vertritt      |
 
-Moldbug hat keine Begriffe für `ueberzeugt` und `fuerchtetStatusverlust`.
+Moldbug hat keine Begriffe für `ueberzeugt` und `feige`.
 Die liefert die `Bruecke`. Ihre Felder sind genau das, was Moldbug
 *nicht* hergibt: Hier liegt der Streit.
 -/
@@ -34,11 +34,11 @@ def bueckIn (M : Moldbug.Theorie) (ueberzeugt : M.Akteur → M.Idee → Prop)
 structure Bruecke (M : Moldbug.Theorie) where
   /-- B1: Innere Überzeugung (bei Moldbug nicht vorgesehen). -/
   ueberzeugt : M.Akteur → M.Idee → Prop
-  /-- B2: Statusangst (bei Moldbug nicht vorgesehen). -/
-  furcht     : M.Akteur → Prop
+  /-- B2: Feigheit (bei Moldbug nicht vorgesehen). -/
+  feige      : M.Akteur → Prop
   /-- B3: Poschardts psychologisches Motiv als *Zusatzannahme*.
       Folgt nicht aus K1–K5. -/
-  motiv      : ∀ a, bueckIn M ueberzeugt a → furcht a
+  motiv      : ∀ a, bueckIn M ueberzeugt a → feige a
 
 /-- Die Interpretation: jedes Moldbug-Modell plus Brücke ist ein
     Poschardt-Modell. P1 folgt aus K4, P2 per Definition, P3 aus B3. -/
@@ -51,7 +51,7 @@ def interpretation (M : Moldbug.Theorie) (B : Bruecke M) : Poschardt.Theorie whe
   vertritt     := M.vertritt
   ueberzeugt   := B.ueberzeugt
   zeitgeist    := M.konsens
-  fuerchtetStatusverlust := B.furcht
+  feige        := B.feige
   hegemonie    := M.konsens_def
   bueck_def    := fun _ => Iff.rfl
   motiv        := B.motiv
