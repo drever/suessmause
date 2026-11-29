@@ -15,6 +15,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 | `Kathedrale/Moldbug.lean` | Signatur + Axiome K1–K5, Monotonie-Lemma, Konsistenzmodell |
 | `Kathedrale/Poschardt.lean` | Signatur + Axiome P1–P3, Gegenmodell "kein Ratchet" |
 | `Kathedrale/Schelsky.lean` | Teil I als abstrakte Hierokratie (H1–H2), Grundthesen G1–G4 mit Seitenzahlen, Selbstanwendungssatz |
+| `Kathedrale/Kospan.lean` | Moldbug → Schelsky ← Poschardt, kommutierendes Dreieck |
 | `Kathedrale/Morphismus.lean` | Brückenannahmen B1–B3, Interpretation Moldbug ⇒ Poschardt, erster Transfersatz |
 
 ## Methode
@@ -41,7 +42,10 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 - [ ] Quellen für alle K* und P* nachtragen
 - [ ] Behauptet Poschardt einen Ratchet? Dann P4.
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
-- [ ] Morphismen Schelsky → Moldbug und Schelsky → Poschardt (Schelsky als gemeinsame Quelle, Span statt direkter Kante)
+- [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
+- [ ] Kriterium gegen degenerierte Übersetzungen (z. B. `koordiniert := False`)
+- [ ] Span-Kandidaten für gemeinsame Vorfahren, von Schelsky selbst genannt: Weber (Teil I), Sorel (S. 11), Veblen, Gehlen
+- [ ] Strukturelle Ähnlichkeit (Analogie) vs. Abstammung (Homologie) methodisch trennen
 - [ ] Klerus als zweites Modell von `Hierokratie` (Schelskys eigene Isomorphie-Behauptung, S. 13)
 
 ## Korrespondenz-Hypothesen (noch unbewiesen)

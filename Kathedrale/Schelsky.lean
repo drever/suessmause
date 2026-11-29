@@ -124,4 +124,46 @@ def spielzeug : Grundthesen where
   umschlag         := fun _ => trivial
   gegner_geraeumt  := fun h => h
 
+/-! ## Teil II.7: Die politische Herrschaft als Gegner (S. 157–162)
+
+Wie Politiker der Heilsherrschaft nachgeben. Dieser Abschnitt enthält
+*beide* Mechanismen: Moldbugs strukturellen (Zustimmungsgewinnung in der
+Demokratie, S. 162) und Poschardts psychologischen ("Herrschaftsfeigheit",
+S. 161). Eigene Signatur, damit Moldbug und Poschardt hineinübersetzt werden
+können (`Kathedrale/Kospan.lean`). -/
+
+structure Politik where
+  Akteur          : Type
+  /-- Argumente und Fragestellungen der sozialen Heilslehre. -/
+  Lehre           : Type
+  heilsverkuender : Akteur → Prop
+  politiker       : Akteur → Prop
+  vertritt        : Akteur → Nat → Lehre → Prop
+  /-- `l` gehört zum Zeitpunkt `t` zur öffentlich herrschenden Heilsargumentation. -/
+  heilslehre      : Nat → Lehre → Prop
+  ueberzeugt      : Akteur → Lehre → Prop
+  /-- "Auseinandersetzungsscheu und Herrschaftsfeigheit" (S. 161). -/
+  herrschaftsfeige : Akteur → Prop
+  /-- Mit `l` lässt sich in der Demokratie Zustimmung gewinnen (S. 162). -/
+  gewinntZustimmung : Lehre → Prop
+  /-- S1 (S. 162): Die Heilsverkünder bestimmen die öffentlichen Fragestellungen.
+      Kodierung wie Moldbug K4: herrschend = von allen Heilsverkündern vertreten. -/
+  hegemonie   : ∀ t l, heilslehre t l ↔ ∀ a, heilsverkuender a → vertritt a t l
+  /-- S2 (S. 162): Weil sich politische Führung über Zustimmung legitimieren muss,
+      werden Gläubigkeiten "fast unvermeidlich" zum Machtgewinn ausgebeutet.
+      Kodierung: Was Zustimmung gewinnt, wird herrschende Lehre. -/
+  ausbeutung  : ∀ l, gewinntZustimmung l → ∃ t, heilslehre t l
+  /-- S3 (S. 162): Diese Bündnisse sind langfristig immer zugunsten der
+      Heilsherrschaft ausgegangen. Kodierung: Ratchet. -/
+  langfristig : ∀ t l, heilslehre t l → heilslehre (t + 1) l
+  /-- S4 (S. 162): Alle Parteien übernehmen die heilsverheißende Argumentation. -/
+  anpassung   : ∀ a t l, politiker a → heilslehre t l →
+                  ∃ t', t ≤ t' ∧ vertritt a t' l
+  /-- S5 (S. 161): Wer als Politiker die Heilslehre gegen die eigene Überzeugung
+      vertritt, ist herrschaftsfeige. Kodierung zu stark: Bei Schelsky
+      "mischt sich" Feigheit nur "ein", neben liberaler Toleranz. -/
+  feigheit    : ∀ a, politiker a →
+                  (∃ t l, heilslehre t l ∧ vertritt a t l ∧ ¬ ueberzeugt a l) →
+                  herrschaftsfeige a
+
 end Kathedrale.Schelsky
