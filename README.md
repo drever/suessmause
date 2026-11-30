@@ -73,6 +73,21 @@ Kriterium 3 ist am leichtesten umzusetzen. Offen ist, ob man ein Maß für die
 "Güte" eines Morphismus definieren kann, z. B. als Verhältnis von
 textgedeckten zu gesetzten Begriffen.
 
+## Im Hintergrund: Meta-Ebene und Selbstbezug
+
+Noch nicht formalisiert, aber im Blick behalten:
+
+- **Immunisierung durch Gattung:** Poschardt rahmt "Shitbürgertum" als Polemik,
+  beansprucht aber zugleich "eine Analyse" zu liefern ([SB, Vorwort, K. 14]).
+  Wie verhält sich die Formalisierung, die den Text als Theorie behandelt, zu
+  einem Text, der sich als Polemik von Theorieansprüchen freistellt?
+- **Selbstbezug des Entlarvungsschemas:** Poschardt deutet progressive Moral
+  als Machtinteresse. Dasselbe Schema lässt sich auf Poschardt anwenden
+  (Buch als Machtstrategie), auf Schelsky und auf uns. Schelskys G1
+  (`polemik_staerkt`) ist eine Instanz davon. Ziel: Ein allgemeines
+  Entlarvungsschema formal fassen und zeigen, was es selektiv *nicht* leisten kann.
+- Verwandt mit der Reflexivitätsfrage im Zorn-Projekt (Hoegls Einwand).
+
 ## Offene Fragen / TODO
 
 - [ ] Quellen für alle K* und P* nachtragen
