@@ -75,6 +75,8 @@ textgedeckten zu gesetzten Begriffen.
 
 ## Im Hintergrund: Meta-Ebene und Selbstbezug
 
+Ausführlich in [HYPOTHESEN.md](HYPOTHESEN.md), H3 und H4.
+
 Noch nicht formalisiert, aber im Blick behalten:
 
 - **Immunisierung durch Gattung:** Poschardt rahmt "Shitbürgertum" als Polemik,
