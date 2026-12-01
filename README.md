@@ -109,6 +109,9 @@ Noch nicht formalisiert, aber im Blick behalten:
 - [ ] Quantoren: "weite Teile", "nahezu alle" statt "alle" (P1, K4, S1)
 - [ ] Gramsci (K. 15) und Tocqueville (K. 16) als Span-Kandidaten; Schelsky (1975) beschreibt Poschardts zweite Phase, die "verbeamteten Rebellionsdarsteller nach 1968" (K. 12), als Zeitgenosse
 - [ ] Belege aus [ES] durch das Original ersetzen
+- [x] Neid: Kapitel "Der Freiheitsneid" (K. 91–95) gelesen, Erweiterung `Freiheitsneid` (N1, N2)
+- [ ] Kapitel "Aufstiegsneid"
+- [ ] Span-Kandidaten Neid: Nietzsche (Ressentiment), Fromm (Furcht vor der Freiheit)
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
 - [x] Kriterium 1 für `alsMoldbug`

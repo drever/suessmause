@@ -72,6 +72,10 @@ structure Theorie extends Signatur where
     Dagegen: Im Original-Vorwort ist die Umkehr eine *Forderung*, keine
     Prognose. Das Shitbürgertum müsse eingehegt und zerlegt werden; Selbstkritik
     sei zu wünschen, davon könne er aber nicht ausgehen [SB, Vorwort, K. 17f.].
+    Neu dafür, jetzt aus dem Original: In den USA falle nach Trumps Sieg 2024
+    "der neue Zeitgeist" über das Shitbürgertum her; dessen Hybris habe es
+    angreifbar gemacht [SB, Der Freiheitsneid, K. 92]. Damit ist P7 für die USA
+    belegt, als Beschreibung, nicht nur als Forderung.
     Bemerkenswert: Nach [SB, K. 15] deutet das Shitbürgertum selbst Fukuyamas
     Ende der Geschichte als Auftrag für ein "ewig währendes" Regime. Den
     Ratchet glaubt also das Milieu, nicht Poschardt. -/
@@ -100,5 +104,32 @@ theorem zeitgeist_nicht_monoton :
       P.zeitgeist t i ∧ ¬ P.zeitgeist (t + 1) i :=
   ⟨ohneRatchet, 0, (), by show (0 : Nat) = 0; rfl,
    by intro h; exact Nat.succ_ne_zero 0 h⟩
+
+/-! ## Freiheitsneid ([SB, Der Freiheitsneid, K. 91–95])
+
+Kandidat, als eigene Erweiterung, damit die bestehenden Übersetzungen nicht
+brechen. Neid ist eine *Relation*: `a` beneidet `b`. -/
+
+structure Freiheitsneid (P : Theorie) where
+  /-- Frei: lebt und genießt seine Freiheit; lässt sich nicht zum "Exemplar
+      seines Milieus" degradieren (K. 94f.). -/
+  frei      : P.Akteur → Prop
+  neidisch  : P.Akteur → P.Akteur → Prop
+  /-- Verfolgt totalitäre, autoritäre oder egalitäre Bestrebungen (K. 95). -/
+  egalitaer : P.Akteur → Prop
+  /-- N1 (K. 95): Nichts quält unfreie Menschen mehr als der Anblick freier.
+      Kodierung zu stark: aus "quält" wird "beneidet". -/
+  qual      : ∀ a b, ¬ frei a → frei b → neidisch a b
+  /-- N2 (K. 95): Der Freiheitsneid ist der Antrieb aller totalitären,
+      autoritären und egalitären Bestrebungen. Neid als *Ursache*. -/
+  antrieb   : ∀ a, egalitaer a → ∃ b, frei b ∧ neidisch a b
+
+/-- Aus N1 folgt: Sobald es einen einzigen freien Menschen gibt, ist jeder
+    Unfreie neidisch. Das zeigt, wie stark N1 ist, und dass man für die
+    Neid-Diagnose nichts über die einzelne Person wissen muss außer "unfrei". -/
+theorem Freiheitsneid.alle_unfreien_neidisch {P : Theorie} (F : Freiheitsneid P)
+    (b : P.Akteur) (hb : F.frei b) :
+    ∀ a, ¬ F.frei a → ∃ c, F.neidisch a c :=
+  fun a ha => ⟨b, F.qual a b ha hb⟩
 
 end Kathedrale.Poschardt

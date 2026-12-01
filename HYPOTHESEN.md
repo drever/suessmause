@@ -69,6 +69,18 @@ durch Polemik, wird selbst Gegenstand der Untersuchung. Damit kommt ein
 Selbstbezug in die Analyse, der sie schwieriger macht. Verwandt mit der
 Reflexivitätsfrage im Zorn-Projekt (Hoegls Einwand).
 
+**Fund in „Der Freiheitsneid“ (K. 93f.).** Poschardt hat selbst eine Theorie
+dazu, wie man dem Entlarvungsschema entgeht: Man entlarvt sich zuerst selbst.
+Trump lege seine Inszenierung offen wie im brechtschen Theater (V-Effekt) und
+werde gerade dadurch glaubwürdig; Poschardt zitiert Chappelle („honest liar“,
+das System sei manipuliert, „weil ich es benutze“) und Krastev (der Zyniker sei
+heute der, dem man vertraut). Wer seine Interessen offen zugibt, kann nicht mehr
+entlarvt werden. Das löst das Patt nicht durch Ethik, sondern durch
+*Authentizität*. Für die Lücke „Selbstbehauptung ohne Ethik“ heißt das:
+Poschardts Kriterium ist Authentizität, nicht Ethik. Und es betrifft H4: Wenn
+Poschardt sein Buch offen als Polemik rahmt, folgt er möglicherweise genau
+dieser Strategie.
+
 **Was wir daraus machen.** Motive lassen sich nicht formalisieren, sie stehen
 nicht im Text. H3 ist deshalb keine Hypothese über Poschardt, sondern über das
 Schema:

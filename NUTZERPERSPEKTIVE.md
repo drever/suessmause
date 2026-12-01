@@ -92,17 +92,25 @@ daran so lustig sei.
 | Behauptung | Im Modell | Ergebnis |
 |---|---|---|
 | B1: Ideologie bestimmt, was als Tatsache anerkannt wird | P1 (Hegemonie): Der Zeitgeist ist, was das Shitbürgertum vertritt | *bestätigt*, aber mit anderem Träger, siehe unten |
-| B1: Träger ist „die deutsche Bevölkerung“ | Poschardt: ein *Milieu*, nicht die Nation | *widerspricht* Poschardt |
+| B1: Träger ist „die deutsche Bevölkerung“ | Poschardt: ein *Milieu*. Aber im Kapitel „Der Freiheitsneid“ auch eine Ebene darüber: Europa gegen Amerika (siehe unten) | *teilweise bestätigt* |
 | B2: Stagnation, Bürokratie, Abwanderung | Poschardt: Der Staat wächst, die Privatwirtschaft schrumpft ([SB, Vorwort, K. 13]). Schelsky: Sinnvermittler gegen Produzenten (G2) | *bestätigt* strukturell; die empirischen Behauptungen prüft das Modell nicht |
-| B3: Verachtung fremden Erfolgs | Lean-Modell: kein Begriff. Poschardt: „Aufstiegsneid“, „Freiheitsneid“ (noch nicht gelesen). Schelsky: Neid als *Folge* der Betreuungsherrschaft (S. 371) | *erweitert* (Bedarf: `neidisch`) |
+| B3: Verachtung fremden Erfolgs | Poschardt: Freiheitsneid der Unfreien auf die Freien, als *Ursache* egalitärer Bestrebungen ([SB, Der Freiheitsneid, K. 95]); jetzt als `Freiheitsneid` in `Poschardt.lean`. Schelsky: Neid als *Folge* der Betreuungsherrschaft (S. 371) | *bestätigt*, mit Unterschieden, siehe unten |
 
 **Beobachtungen:**
 
 1. **Vom Milieu zur Nation.** Der Post übersetzt Poschardts `shitbuerger` auf
-   *alle* Deutschen. Formal ist das genau die degenerierte Übersetzung aus
-   Kriterium 1: ein Prädikat, das alles umfasst. In einer solchen Übersetzung gibt
-   es keine Bürgerlichen mehr, die sich bücken könnten. Poschardts Unterscheidung
+   *alle* Deutschen. Formal ist das die degenerierte Übersetzung aus
+   Kriterium 1: ein Prädikat, das alles umfasst. Dann gibt es keine
+   Bürgerlichen mehr, die sich bücken könnten, und Poschardts Unterscheidung
    zwischen Shitbürgern, Bückbürgern und dem Rest bricht zusammen.
+   *Korrektur nach Lektüre von „Der Freiheitsneid“:* Poschardt hat selbst eine
+   Ebene oberhalb des Milieus. Die Mutigen hätten Europa vor 400 Jahren
+   verlassen; seitdem setze sich in Europa die „genetische Disposition zum
+   Wettbewerb und zur Eigenverantwortung“ nur geschwächt durch (K. 91, 95). Der
+   Post liegt mit der Nation also näher an Poschardt als zunächst angenommen,
+   nur dass Poschardt von Europa spricht, nicht von Deutschland, und
+   biologisch argumentiert. Ob diese Behauptung stimmt, prüft das Modell nicht;
+   einen empirischen Beleg dafür nennt der Text nicht.
 2. **Motivzuschreibung.** Vom Lachen auf Verachtung fremden Erfolgs zu
    schließen, ist eine Instanz des Entlarvungsschemas (H3). Ohne unabhängiges
    Kriterium dafür, wann jemand neidisch ist, ist die Deutung nicht widerlegbar.
@@ -113,10 +121,27 @@ daran so lustig sei.
    Studio auf eine nationale Mentalität zu schließen, ist eine Verallgemeinerung,
    die keines der Modelle trägt.
 
+**Antwort aus „Der Freiheitsneid“ (K. 91–95):** Poschardt versteht Neid als
+*Ursache*: Der Freiheitsneid sei der Antrieb aller totalitären, autoritären und
+egalitären Bestrebungen (K. 95). Er kehrt damit Schelskys Richtung um, bei dem
+Neid ein *Produkt* der Betreuungsherrschaft ist (S. 371). Gemeinsam ist beiden
+die Wurzel Angst: Bei Poschardt ist Freiheit eine Zumutung für den, der sie
+fürchtet (K. 95), bei Schelsky sind die Ängstlichen und Ohnmächtigen der
+Sinngebung am ehesten ausgeliefert (H1, S. 41f.). Strukturell ist das
+Nietzsches Ressentiment; Poschardt beruft sich im selben Kapitel auf Nietzsche
+(aktiver gegen passiven Nihilismus, K. 92). Span-Kandidaten: Nietzsche,
+*Genealogie der Moral*; Fromm, *Die Furcht vor der Freiheit*.
+
+Und: Der Satz `alle_unfreien_neidisch` zeigt, wie stark die Kodierung von N1
+ist. Gibt es einen einzigen freien Menschen, ist jeder Unfreie neidisch. Für die
+Neid-Diagnose muss man über die einzelne Person nichts wissen außer „unfrei“.
+Das ist dieselbe Struktur wie beim Post: von einer Eigenschaft der Gruppe auf
+das Motiv der Einzelnen.
+
 **Offene Fragen:**
 
-* Wie versteht Poschardt Neid, als Ursache oder als Folge? (Kapitel
-  „Freiheitsneid“, „Aufstiegsneid“)
+* Wie hängen „Aufstiegsneid“ und Freiheitsneid zusammen? (Kapitel
+  „Aufstiegsneid“)
 * Würde Poschardt das Lachen selbst als Neid deuten oder als Milieu-Reflex?
   Seine Rückfrage im Video deutet auf Irritation, nicht auf eine Diagnose.
 
