@@ -24,6 +24,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 | `Kathedrale/Kospan.lean` | Moldbug → Schelsky ← Poschardt, kommutierendes Dreieck |
 | `Kathedrale/Degeneriert.lean` | Kriterium 1 (Kontingenz auf Signaturebene), `alsMoldbug` scheitert an `koordiniert` |
 | `Kathedrale/Stellen.lean` | Textstellen als benannte Lesarten (Pilot: SB K. 15, K. 92) |
+| `Kathedrale/Schwach.lean` | Poschardt mit schwacher Lesart von P1; was hält, was bricht |
 | `Kathedrale/Morphismus.lean` | Brückenannahmen B1–B3, Interpretation Moldbug ⇒ Poschardt, erster Transfersatz |
 
 ## Methode
@@ -107,7 +108,8 @@ Noch nicht formalisiert, aber im Blick behalten:
   - P5 Ausschluss: das exklusive "Wir" definiert das Nicht-Wir, Denunziation, mediale Schauprozesse; wer kritische Fragen hatte, gehörte nicht dazu (K. 15f.)
   - P6 Calvinistische Struktur: Erwählte und Sünder, "sündenfreie Eliten", Status über moralische Reinheit, Erwählte erkennen sich am Stil (K. 14); säkularprotestantische Verschiebung nach 1989 (K. 17). Fast wörtlich Moldbugs These, Progressivismus sei säkularisierter Calvinismus/Puritanismus
   - P8 Maskierung: Das Shitbürgertum gibt sich als Bewahrer der Nachkriegsordnung und baut zugleich "kulturelle Umgehungsstraßen" (K. 17). Entspricht Schelskys G3
-- [ ] Quantoren: "weite Teile", "nahezu alle" statt "alle" (P1, K4, S1)
+- [x] Quantoren für P1: schwache Lesart in `Schwach.lean`. Ergebnis: kein bisheriger Satz hängt an der Stärke von P1; Moldbug-Übersetzung braucht B0 (Kathedrale nicht leer); starke Lesart hat ein degeneriertes Modell (leere Elite)
+- [ ] Quantoren für K4 und S1 ebenso schwächen
 - [ ] Gramsci (K. 15) und Tocqueville (K. 16) als Span-Kandidaten; Schelsky (1975) beschreibt Poschardts zweite Phase, die "verbeamteten Rebellionsdarsteller nach 1968" (K. 12), als Zeitgenosse
 - [ ] Belege aus [ES] durch das Original ersetzen
 - [x] Neid: Kapitel "Der Freiheitsneid" (K. 91–95) gelesen, Erweiterung `Freiheitsneid` (N1, N2)

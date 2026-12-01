@@ -5,3 +5,4 @@ import Kathedrale.Schelsky
 import Kathedrale.Kospan
 import Kathedrale.Degeneriert
 import Kathedrale.Stellen
+import Kathedrale.Schwach
