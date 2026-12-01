@@ -67,38 +67,58 @@ bestätigen, herausfordern oder eine Erweiterung nötig machen.
 
 ### Fall 1: Neid (@WallStreetMav, 01.12.2026)
 
-**Kontext:** In einem Interview zu *Shitbürgertum* und *Bückbürgertum* wurde
-Poschardt nach großartigen Unternehmern gefragt. Er nannte Musk und Thiel, das
-Publikum lachte. Der X-Account @WallStreetMav deutete das Lachen als Zeichen,
-dass die Deutschen neidisch seien.
+**Quelle:** [Post von @WallStreetMav auf X](https://x.com/WallStreetMav/status/2127399423172825499),
+mit Video eines Ausschnitts aus der Late-Night-Comedy-Show „Journal Deluxe“.
 
-*Der Wortlaut des Posts ist noch nachzutragen, ebenso das Interview.*
+**Kontext:** Poschardt wird gefragt, wer die bedeutendsten visionären
+Unternehmer unserer Zeit seien. Er nennt Elon Musk und Peter Thiel. Als der Name
+Musk fällt, lacht das Publikum. Laut dem Post fragt Poschardt daraufhin, was
+daran so lustig sei.
 
-**Übersetzung ins Modell:** Behauptet wird ein Prädikat `neidisch` auf Akteuren,
-das ein beobachtetes Verhalten (Lachen) erklären soll. Zugeschrieben wird es
-einer *Nation*.
+**Die Deutung des Accounts** (paraphrasiert, englisches Original unter dem Link):
 
-**Was das Modell bisher sagt:**
+* B1 *Ursache:* Die deutsche Bevölkerung sei durch linke und grüne Ideologie so
+  vergiftet, dass sie offensichtliche Tatsachen nicht mehr anerkennen könne, etwa
+  Musks unternehmerischen Erfolg mit Tesla und SpaceX.
+* B2 *Hintergrund:* Deutschland sei wirtschaftlich stagniert, durch Bürokratie
+  und hohe Energiepreise gelähmt; selbst große Konzerne wie Mercedes investierten
+  nicht mehr in deutsche Werke.
+* B3 *Diagnose:* Das Lachen sei ein Warnsignal für eine Mentalität, die sich in
+  Deutschland gebildet habe. Schluss des Posts: „They despise the success of
+  others.“
 
-* Das Lean-Modell hat keinen Begriff von Neid. → *erweitert* (Bedarf)
-* Poschardts Buch hat ihn sehr wohl: Kapitel „Der Freiheitsneid“ und
-  „Aufstiegsneid“, davor „Abspaltung von Fleiß und Ehrgeiz“ (laut
-  Inhaltsverzeichnis, noch nicht gelesen). Dem Anschein nach schreibt Poschardt
-  Neid einem *Milieu* zu, nicht der Nation. In seinem Modell wäre das Lachen
-  dann ein Symptom des Shitbürgertums. → *offen*
-* Schelsky hat das Kapitel „Die Verleumdung der Leistung“ (S. 181). Neid kommt
-  bei ihm als *Folge* der Herrschaft vor: Die „Betreuungsherrschaft“ erzeugt
-  einen neuen Untertan, dessen vergebliches Aufbegehren sich als Ressentiment
-  äußert, unter anderem als Neid (S. 371). → *offen*: Versteht Poschardt Neid
-  als Ursache oder als Folge?
-* Methodisch: „Die lachen, weil sie neidisch sind“ ist eine Zuschreibung von
-  Motiven, also eine Instanz des Entlarvungsschemas (H3). Ohne ein unabhängiges
-  Kriterium dafür, wann jemand neidisch ist, ist ein Axiom wie „wer Musk belacht,
-  ist neidisch“ nicht widerlegbar. Für das Lachen gibt es konkurrierende
-  Erklärungen, etwa die politische Umstrittenheit der Genannten.
+**Übersetzung ins Modell und Prüfung:**
 
-**Nächster Schritt:** Die Kapitel „Freiheitsneid“ und „Aufstiegsneid“ lesen und
-`neidisch` als Kandidat in `Poschardt.lean` aufnehmen.
+| Behauptung | Im Modell | Ergebnis |
+|---|---|---|
+| B1: Ideologie bestimmt, was als Tatsache anerkannt wird | P1 (Hegemonie): Der Zeitgeist ist, was das Shitbürgertum vertritt | *bestätigt*, aber mit anderem Träger, siehe unten |
+| B1: Träger ist „die deutsche Bevölkerung“ | Poschardt: ein *Milieu*, nicht die Nation | *widerspricht* Poschardt |
+| B2: Stagnation, Bürokratie, Abwanderung | Poschardt: Der Staat wächst, die Privatwirtschaft schrumpft ([SB, Vorwort, K. 13]). Schelsky: Sinnvermittler gegen Produzenten (G2) | *bestätigt* strukturell; die empirischen Behauptungen prüft das Modell nicht |
+| B3: Verachtung fremden Erfolgs | Lean-Modell: kein Begriff. Poschardt: „Aufstiegsneid“, „Freiheitsneid“ (noch nicht gelesen). Schelsky: Neid als *Folge* der Betreuungsherrschaft (S. 371) | *erweitert* (Bedarf: `neidisch`) |
+
+**Beobachtungen:**
+
+1. **Vom Milieu zur Nation.** Der Post übersetzt Poschardts `shitbuerger` auf
+   *alle* Deutschen. Formal ist das genau die degenerierte Übersetzung aus
+   Kriterium 1: ein Prädikat, das alles umfasst. In einer solchen Übersetzung gibt
+   es keine Bürgerlichen mehr, die sich bücken könnten. Poschardts Unterscheidung
+   zwischen Shitbürgern, Bückbürgern und dem Rest bricht zusammen.
+2. **Motivzuschreibung.** Vom Lachen auf Verachtung fremden Erfolgs zu
+   schließen, ist eine Instanz des Entlarvungsschemas (H3). Ohne unabhängiges
+   Kriterium dafür, wann jemand neidisch ist, ist die Deutung nicht widerlegbar.
+3. **Konkurrierende Erklärungen,** die das Modell nicht ausschließt: der Rahmen
+   einer Comedy-Show, in der das Publikum auf Lacher eingestellt ist (im Post
+   nicht erwähnt), und die politische Umstrittenheit der Genannten.
+4. **Eine Beobachtung, eine Nation.** Von einer Publikumsreaktion in einem
+   Studio auf eine nationale Mentalität zu schließen, ist eine Verallgemeinerung,
+   die keines der Modelle trägt.
+
+**Offene Fragen:**
+
+* Wie versteht Poschardt Neid, als Ursache oder als Folge? (Kapitel
+  „Freiheitsneid“, „Aufstiegsneid“)
+* Würde Poschardt das Lachen selbst als Neid deuten oder als Milieu-Reflex?
+  Seine Rückfrage im Video deutet auf Irritation, nicht auf eine Diagnose.
 
 ## Ideen
 
