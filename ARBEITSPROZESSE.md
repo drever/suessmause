@@ -6,10 +6,11 @@ Wie wir in diesem Projekt arbeiten. Beteiligt sind Johannes und Claude.
 
 ## Rollen
 
-* **Johannes:** besorgt die Quellen (PDFs, Screenshots), baut lokal
-  (`lake build`), mergt Branches, entscheidet über Axiome und Richtung.
+* **Johannes:** besorgt die Quellen (PDFs, Screenshots), baut und prüft
+  lokal (`lake build`), gibt Branches zum Merge frei, entscheidet über Axiome
+  und Richtung.
 * **Claude:** liest die Quellen, schlägt Axiome und Übersetzungen vor, schreibt
-  Lean-Code und Dokumentation, pusht auf Branches. Claude kann in seiner Umgebung
+  Lean-Code und Dokumentation, pusht auf Branches und mergt sie nach Freigabe. Claude kann in seiner Umgebung
   kein Lean installieren. Alles, was Claude pusht, ist ungebaut, bis Johannes es
   gebaut hat.
 
@@ -83,11 +84,14 @@ eine Signatur (`Stelle`).
 
 ## Ablauf: Code
 
-1. Jedes Thema bekommt einen eigenen Branch von `main`.
+1. **Ein Branch pro Aufgabe**, immer von `main` abgezweigt, nicht von einem
+   anderen offenen Branch. So entstehen keine Ketten.
 2. Claude pusht auf den Branch. Die Commits sind als ungeprüft markiert.
-3. Johannes baut (`lake build`) und meldet Fehler zurück.
-4. Erst wenn alles ohne Fehler und ohne `sorry` durchläuft, mergt Johannes nach
-   `main`.
+3. Johannes pullt, baut (`lake build`) und prüft. Fehler meldet er zurück,
+   Claude behebt sie auf demselben Branch.
+4. Läuft alles ohne Fehler und ohne `sorry` durch, gibt Johannes Bescheid, und
+   **Claude mergt nach `main`**. Danach beginnt die nächste Aufgabe wieder
+   von `main`.
 
 ## Qualitätskriterien für Übersetzungen
 
