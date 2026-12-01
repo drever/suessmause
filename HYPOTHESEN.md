@@ -46,6 +46,21 @@ Poschardts Theorie ist im Wesentlichen eine Übersetzung bestehender Analysen.
 * **Bisher:** P1–P3 laufen fast vollständig über Schelsky II.7, einschließlich
   der Feigheit (`dreieck`). Kandidaten für Eigenes: Umkehr (P7) und die
   Psychologie der Abspaltungsabwehr (K. 14).
+* **Großer Fund in „Aufstiegsneid“ (K. 98f.):** Poschardt zitiert Schelsky
+  ausdrücklich und lobend. Schelsky habe den „Pyrrhussieg“ des langen Marsches
+  durch die Institutionen schon 1971 in einem „exzellenten Essay“ vorausgesagt
+  und das Shitbürgertum als „neue Priesterherrschaft“ gesehen, deren
+  „Sozialvormundschaft über die Arbeitenden“ Machtstrategie gewesen sei, nicht
+  Emanzipation. Das Wort „Sozialvormundschaft“ steht auch in Schelskys Buch von
+  1975 (S. 86); der Essay von 1971 ist in Schelskys Band *Systemüberwindung,
+  Demokratisierung, Gewaltenteilung* (1973) wieder abgedruckt, den Schelsky 1975
+  selbst zitiert. Damit ist die Kante **Schelsky → Poschardt nicht nur
+  strukturell (Analogie), sondern belegte Rezeption (Homologie)**. Die Kante
+  Schelsky → Moldbug bleibt Analogie.
+* **Konsequenz für H2:** Der Kern von H1, progressive Anliegen als
+  Machtstrategie, ist in Poschardts eigener Darstellung Schelskys These. H2
+  („bedient sich bestehender Analysen“) ist damit für diesen Kern bestätigt,
+  allerdings als *ausgewiesene* Übernahme.
 * **Vorbehalte:** Poschardt nennt Gramsci und Tocqueville offen, „sich
   bedienen“ ist also zum Teil ausgewiesene Rezeption. Fehlende Originalität ist
   für sich noch kein Vorwurf. Und strukturelle Ähnlichkeit beweist keine
@@ -101,6 +116,14 @@ verlagert wird: von Motiven auf Axiome. Eine Lean-Formalisierung der
 Zusammenhänge gibt allen, auch den „Bürgern“, die Möglichkeit, sich selbst mit
 den Zusammenhängen auseinanderzusetzen. Wer widerspricht, zeigt auf eine Zeile,
 statt dem anderen Machtinteressen vorzuwerfen.
+
+**Fund in „Aufstiegsneid“ (K. 103): Strategie im Text selbst.** Poschardt
+nennt die explizit antisozialen Positionen der Popkultur die „strategisch
+wertvollsten Verbündeten“ für eine Dekonstruktion der kulturellen Dominanz des
+Shitbürgertums. Dass das Buch strategisch ist, muss man ihm also nicht als
+Motiv unterstellen: Es formuliert selbst ein kulturpolitisches Programm. Damit
+verschiebt sich ein Teil von H3 von der Motivzuschreibung (nicht prüfbar) zum
+Text (prüfbar).
 
 ## H4: Immunisierung durch Polemik
 

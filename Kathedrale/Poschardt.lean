@@ -132,4 +132,39 @@ theorem Freiheitsneid.alle_unfreien_neidisch {P : Theorie} (F : Freiheitsneid P)
     ∀ a, ¬ F.frei a → ∃ c, F.neidisch a c :=
   fun a ha => ⟨b, F.qual a b ha hb⟩
 
+/-! ## Aufstieg ([SB, Aufstiegsneid, K. 97–103])
+
+Poschardt unterscheidet zwei Arten von Aufstieg:
+* den staatlich geförderten Aufstieg nach 1968 (BAföG), der Loyalitäten
+  konstruiert (K. 97), und
+* den disruptiven, "virtuosen" Aufstieg aus dem Rand: HipHop, "Gangster",
+  Musk (K. 99–103), Schumpeters schöpferische Zerstörung.
+
+Neid kommt in den gelesenen Seiten kaum ausdrücklich vor, nur als Misstrauen des
+Aufsteigers gegenüber denen, die in Wohlstand hineingeboren wurden (K. 97). -/
+
+structure Aufstieg (P : Theorie) where
+  /-- Über staatliche Förderung aufgestiegen (BAföG, K. 97). -/
+  staatsaufsteiger : P.Akteur → Prop
+  /-- Disruptiver Aufstieg, der sich Freiheiten "erkämpft" (K. 102). -/
+  disruptiv        : P.Akteur → Prop
+  /-- A1 (K. 97): Die staatliche Förderung konstruiert Loyalitäten zur Agenda
+      der 68er; der Aufsteiger wird zum "Bückling im Marsch durch die
+      Institutionen". Kodierung: dieselbe Form wie Moldbugs K5 (`outer_party`),
+      mit `konservativ` ↦ `staatsaufsteiger`. -/
+  loyalitaet : ∀ a t i, staatsaufsteiger a → P.zeitgeist t i →
+                 ∃ t', t ≤ t' ∧ P.vertritt a t' i
+
+/-- **Bücken ohne Feigheit.** Ein staatlich geförderter Aufsteiger, der eine
+    herrschende Idee nicht teilt, vertritt sie trotzdem irgendwann, ohne dass
+    dafür `feige` gebraucht wird. Poschardt hat also auch einen *strukturellen*
+    Mechanismus des Bückens (Abhängigkeit), allerdings für eine andere Gruppe
+    als die Bückbürger aus P2: Der Staatsaufsteiger ist nicht `buergerlich`. -/
+theorem Aufstieg.bueckt_ohne_feigheit {P : Theorie} (A : Aufstieg P)
+    (a : P.Akteur) (t : Nat) (i : P.Idee)
+    (hs : A.staatsaufsteiger a) (hz : P.zeitgeist t i) (hu : ¬ P.ueberzeugt a i) :
+    ∃ t', t ≤ t' ∧ P.vertritt a t' i ∧ ¬ P.ueberzeugt a i := by
+  obtain ⟨t', hle, hv⟩ := A.loyalitaet a t i hs hz
+  exact ⟨t', hle, hv, hu⟩
+
 end Kathedrale.Poschardt

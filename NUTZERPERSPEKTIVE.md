@@ -140,8 +140,14 @@ das Motiv der Einzelnen.
 
 **Offene Fragen:**
 
-* Wie hängen „Aufstiegsneid“ und Freiheitsneid zusammen? (Kapitel
-  „Aufstiegsneid“)
+* Wie hängen „Aufstiegsneid“ und Freiheitsneid zusammen? Nach K. 97–103:
+  Neid kommt im Kapitel kaum ausdrücklich vor, nur als Misstrauen des
+  Aufsteigers gegenüber den Wohlstandserben (K. 97). Das Kapitel unterscheidet
+  vor allem zwei Arten von Aufstieg: den staatlich geförderten (BAföG), der
+  Loyalität erzeugt, und den disruptiven aus dem Rand (HipHop, Musk). Bewundert
+  wird der zweite. Musk erscheint hier als Vorbild des disruptiven Aufsteigers,
+  das Lachen im Studio wäre in Poschardts Modell also eher Abwehr des
+  Disruptiven als Neid auf Reichtum. → *offen*
 * Würde Poschardt das Lachen selbst als Neid deuten oder als Milieu-Reflex?
   Seine Rückfrage im Video deutet auf Irritation, nicht auf eine Diagnose.
 

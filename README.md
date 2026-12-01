@@ -110,7 +110,9 @@ Noch nicht formalisiert, aber im Blick behalten:
 - [ ] Gramsci (K. 15) und Tocqueville (K. 16) als Span-Kandidaten; Schelsky (1975) beschreibt Poschardts zweite Phase, die "verbeamteten Rebellionsdarsteller nach 1968" (K. 12), als Zeitgenosse
 - [ ] Belege aus [ES] durch das Original ersetzen
 - [x] Neid: Kapitel "Der Freiheitsneid" (K. 91–95) gelesen, Erweiterung `Freiheitsneid` (N1, N2)
-- [ ] Kapitel "Aufstiegsneid"
+- [x] Kapitel "Aufstiegsneid" (K. 97–103), Erweiterung `Aufstieg` (A1), Satz `bueckt_ohne_feigheit`
+- [ ] Poschardt zitiert Schelskys Essay von 1971 (K. 98f.): Kante Schelsky → Poschardt als belegte Rezeption markieren
+- [ ] Kodierung von S3 überdenken: Poschardt liest Schelsky als Prognose eines "Pyrrhussiegs", nicht eines Ratchets
 - [ ] Span-Kandidaten Neid: Nietzsche (Ressentiment), Fromm (Furcht vor der Freiheit)
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?
 - [x] Schelsky II.7 als Kospan-Spitze: Moldbug und Poschardt übersetzen sich beide hinein
