@@ -39,6 +39,21 @@ Jede Aussage im Modell gehört zu genau einer Schicht:
 Paraphrasen sind durch das Original zu ersetzen. Der Abgleich des Vorworts hat
 gezeigt, dass [ES] eigene Prognosen hinzufügt.
 
+## Textstellen als Lesarten
+
+Jede Textstelle, auf die sich das Modell stützt, bekommt in
+`Kathedrale/Stellen.lean` einen Namen und eine **Lesart**, eine Aussage über
+eine Signatur (`Stelle`).
+
+* Ob eine Lesart den Text trifft, prüft man durch Nachlesen. Alles danach ist
+  Beweis.
+* Mehrere Lesarten derselben Stelle stehen nebeneinander, z. B.
+  `sb_k15_stark` und `sb_k15_schwach`. Sätze der Form „A ⇒ B“ ordnen sie.
+* Sätze nehmen Lesarten als Hypothesen. An der Signatur eines Satzes sieht man,
+  auf welchen Stellen er steht. Ändert man die Lesart, zeigt `lake build`, was
+  noch hält.
+* Ziel: Die Axiome der Theorien schrittweise als Bündel von Lesarten ausdrücken.
+
 ## Quellen und Belege
 
 * **Belegformat:** `[SB, Kapitel, K. n]` für Poschardts *Shitbürgertum*

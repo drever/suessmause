@@ -23,6 +23,7 @@ Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 | `Kathedrale/Schelsky.lean` | Teil I als abstrakte Hierokratie (H1–H2), Grundthesen G1–G4 mit Seitenzahlen, Selbstanwendungssatz |
 | `Kathedrale/Kospan.lean` | Moldbug → Schelsky ← Poschardt, kommutierendes Dreieck |
 | `Kathedrale/Degeneriert.lean` | Kriterium 1 (Kontingenz auf Signaturebene), `alsMoldbug` scheitert an `koordiniert` |
+| `Kathedrale/Stellen.lean` | Textstellen als benannte Lesarten (Pilot: SB K. 15, K. 92) |
 | `Kathedrale/Morphismus.lean` | Brückenannahmen B1–B3, Interpretation Moldbug ⇒ Poschardt, erster Transfersatz |
 
 ## Methode
@@ -112,6 +113,7 @@ Noch nicht formalisiert, aber im Blick behalten:
 - [x] Neid: Kapitel "Der Freiheitsneid" (K. 91–95) gelesen, Erweiterung `Freiheitsneid` (N1, N2)
 - [x] Kapitel "Aufstiegsneid" (K. 97–103), Erweiterung `Aufstieg` (A1), Satz `bueckt_ohne_feigheit`
 - [ ] Poschardt zitiert Schelskys Essay von 1971 (K. 98f.): Kante Schelsky → Poschardt als belegte Rezeption markieren
+- [ ] Textstellen: alle Axiome als Lesarten in `Stellen.lean` ausdrücken; Werkzeug, das zu jedem Satz die benutzten Stellen auflistet
 - [ ] Kodierung von S3 überdenken: Poschardt liest Schelsky als Prognose eines "Pyrrhussiegs", nicht eines Ratchets
 - [ ] Span-Kandidaten Neid: Nietzsche (Ressentiment), Fromm (Furcht vor der Freiheit)
 - [ ] Moldbugs Normativität (Souveränität, Formalismus) vs. Poschardts Mündigkeit: wo scheitert der Morphismus?

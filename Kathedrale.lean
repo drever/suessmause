@@ -4,3 +4,4 @@ import Kathedrale.Morphismus
 import Kathedrale.Schelsky
 import Kathedrale.Kospan
 import Kathedrale.Degeneriert
+import Kathedrale.Stellen
