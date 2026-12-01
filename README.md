@@ -8,6 +8,12 @@ Erster Fall: Curtis Yarvins (Mencius Moldbug) "Kathedrale" und Ulf Poschardts
 Die Formalisierung ist Interpretation. Der Gewinn: Man kann über die
 Kodierung streiten, und die Korrespondenz ist danach überprüfbar.
 
+## Dokumente
+
+- [HYPOTHESEN.md](HYPOTHESEN.md): was wir zeigen wollen
+- [NUTZERPERSPEKTIVE.md](NUTZERPERSPEKTIVE.md): wie man mit dem Modell arbeitet, Fragen und Zitate von außen
+- [ARBEITSPROZESSE.md](ARBEITSPROZESSE.md): wie wir vorgehen
+
 ## Aufbau
 
 | Datei | Inhalt |
